@@ -1,0 +1,44 @@
+.padre{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 3fr 1fr;
+    grid-template-areas:"Tit Tit Tit"
+                        "Menu cont plub"
+                        "pie pie pie";
+}
+.Tit{
+    grid-area: Tit;
+    background-color: orange;
+}
+.Menu{
+    grid-area: Menu;
+    background-color: aqua;
+}
+.cont{
+    grid-area: cont;
+}
+.plub{
+    grid-area: plub;
+}
+.pie{
+    grid-area: pie;
+}
+.img1{
+    width: 650px;
+    height: 400px;
+}
+.img2{
+    width: 300px;
+    height: 300px;
+}
+ul{
+    list-style-type: none;
+    padding: 10px;
+}
+li{
+    padding: 10px;
+}
+.img3{
+    width: 180px;
+    height: 180px;
+}

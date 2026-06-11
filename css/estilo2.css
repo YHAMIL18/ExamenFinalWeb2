@@ -1,0 +1,100 @@
+.padre2{
+    display: grid;
+    gap: 5px;
+    margin: 10px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas:"caj1 caj2 caj3 caj4"
+                        "caj5 caj6 caj7 caj8"
+                        "caj9 caj10 caj11 caj12"
+                        "caj13 caj14 caj15 caj16"
+                        "caj17 caj18 caj19 caj20";
+    background-color: blueviolet;
+}
+.caj1{
+    grid-area: caj1;
+    background-color: blue;
+}
+.caj2{
+    grid-area: caj2;
+    background-color: blue;
+}
+.caj3{
+    grid-area: caj3;
+    background-color: blue;
+}
+.caj4{
+    grid-area: caj4;
+    background-color: blue;
+}
+.caj5{
+    grid-area: caj5;
+    background-color: blue;
+}
+.caj6{
+    grid-area: caj6;
+}
+.caj7{
+    grid-area: caj7;
+}
+.caj8{
+    grid-area: caj8;
+}
+.caj9{
+    grid-area: caj9;
+    background-color: blue;
+}
+.caj10{
+    grid-area: caj10;
+}
+.caj11{
+    grid-area: caj11;
+    background-color: blue;
+}
+.caj12{
+    grid-area: caj12;
+    background-color: blue;
+}
+.caj13{
+    grid-area: caj13;
+    background-color: blue;
+}
+.caj14{
+    grid-area: caj14;
+}
+.caj15{
+    grid-area: caj15;
+}
+.caj16{
+    grid-area: caj16;
+    background-color: blue;
+}
+.caj17{
+    grid-area: caj17;
+    background-color: blue;
+}
+.caj18{
+    grid-area: caj18;
+    background-color: blue;
+}
+.caj19{
+    grid-area: caj19;
+    background-color: blue;
+}
+.caj20{
+    grid-area: caj20;
+    background-color: blue;
+}
+
+.Menu1{
+    background-color:aqua;
+}
+.tit1{
+    background-color: orange;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: start;
+    gap: 30px;
+}
